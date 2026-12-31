@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+safetensors
+torch --index-url https://download.pytorch.org/whl/cpu
+supabase
+python-dotenv
